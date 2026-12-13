@@ -4,7 +4,7 @@ Overview
 We compared PCA, Harmony, and scVI on human lung single-cell RNA sequencing data. We asked how well each method mixed cells from different batches while keeping cell types distinct.
 
 Dataset
-The scIB lung atlas contains 32,472 cells from 16 batches, with 17 annotated cell types and 2,000 selected genes. The input file is included in the project and is also available from scvi-tools.
+The scIB lung atlas contains 32,472 cells from 16 batches, with 17 annotated cell types and 2,000 selected genes. The input file is available from scvi-tools.
 https://exampledata.scverse.org/scvi-tools/lung_atlas_preprocessed.h5ad
 
 Project Structure
