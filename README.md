@@ -38,6 +38,6 @@ Results
 Among the three main methods, Harmony scored highest for batch mixing and cell-type separation. Reducing scVI from 30 to 10 latent dimensions improved its adjusted Rand index but reduced batch mixing. Removing batch conditioning gave scVI its lowest batch-mixing score.
 
 Contributors
-Xiaoxuan Hou — Data preparation and scVI training.
-Zheshuo Zhang — Baseline methods and evaluation.
-Bohan Chen — Ablation study.
+Xiaoxuan Hou: Data preparation and scVI training.
+Zheshuo Zhang: Baseline methods and evaluation.
+Bohan Chen: Ablation study.
